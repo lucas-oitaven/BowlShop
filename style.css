@@ -1,0 +1,479 @@
+/* RESET BÁSICO */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: white;
+}
+
+/* LINKS PADRÃO */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* MENU */
+
+.menu {
+    width: 100%;
+    padding: 20px 5%;
+    background-color: #D4E7F5;
+}
+
+.menu nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#logo img {
+    height: 40px;
+}
+
+.botao-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.botao-menu li a:hover {
+    color: #8cc63e;
+}
+
+/* Main */
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 5%;
+    background-color: #D4E7F5;
+    position: relative;
+    overflow: hidden;
+}
+
+.home img {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+.home-texto {
+    width: 50%;
+    max-width: 500px;
+    text-align: left;
+    padding-right: 50px;
+}
+
+.home-texto h1 {
+    /* Estilo do título 'Rice Bowl' */
+    font-family: 'Great Vibes', cursive;
+    font-size: 6em;
+    color: #5F60B2;
+    display: block;
+    line-height: 1;
+}
+
+.home-texto h1 span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.5em;
+    font-weight: 700;
+    color: #5F60B2;
+    display: block;
+    /* Garante que 'BOWL' fique embaixo ou tenha espaçamento */
+}
+
+.home-texto p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+#botao-menu {
+    /* Estilo do botão 'View our menu' */
+    background-color: #bb1f1f;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+#botao-menu:hover {
+    scale: 1.1;
+    transition: transform 0.3s ease;
+    transition-delay: 0.5s;
+}
+
+/* About */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 5%;
+    background-color: #f7f9fa;
+}
+
+.about img {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    padding-right: 0;
+    padding-left: 50px;
+}
+
+.about-texto {
+    /* Usamos 'order: -1;' no texto para forçá-lo a vir primeiro (esquerda) */
+    order: -1;
+    width: 50%;
+    max-width: 500px;
+    text-align: left;
+    padding-left: 0;
+    padding-right: 50px;
+}
+
+.about-texto h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.about-texto h1 span {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.2em;
+    color: #5F60B2;
+    display: block;
+    line-height: 1;
+}
+
+.about-texto p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+/* Menu/Cardápio */
+
+section.menu {
+    text-align: center;
+    padding: 80px 5%;
+    background-color: #5F60B2;
+    color: #fff;
+}
+
+.menu-texto h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.menu-texto p {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+.menu-texto ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    /* Garante que funcione em telas menores */
+    padding: 0;
+}
+
+.menu-texto ul li:hover {
+    scale: 1.3;
+    transition: transform 0.3s ease;
+    transition-delay: 0.5s;
+}
+
+.menu-texto ul li {
+    width: 30%;
+    max-width: 300px;
+    text-align: center;
+
+}
+
+.menu-texto ul li img {
+    /* Estilo da imagem do prato */
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.menu-texto ul li p:first-of-type {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.menu-texto ul li p:last-child {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-top: 5px;
+}
+
+
+
+/* Links importantes */
+
+/* Rodapé*/
+
+footer {
+    background-color: #f7f9fa;
+    padding: 40px 5% 10px 5%;
+    font-size: 14px;
+    color: #666;
+}
+
+.rodape {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Container principal para as colunas de links */
+.rodape section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+}
+
+/* Estilo das colunas de navegação (About Us, Lorem, etc.) */
+.rodape nav {
+    flex-basis: 20%;
+}
+
+.rodape nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape nav ul li {
+    margin-bottom: 8px;
+}
+
+.rodape nav ul li a:hover {
+    color: #8cc63e;
+}
+
+/* Rodapé Inferior */
+.privacy {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.privacy span {
+    margin-right: auto;
+}
+
+.privacy a {
+    color: #666;
+}
+
+.privacy a:hover {
+    color: #8cc63e;
+}
+
+/* Media Queries */
+
+/* ------------------------------------------- */
+/* PONTO DE RUPTURA: Telas menores que 768px */
+/* ------------------------------------------- */
+@media (max-width: 768px) {
+
+    /* 1. Menu de Navegação */
+    .menu nav {
+        flex-direction: column;
+        /* Empilha a logo e o menu */
+        align-items: flex-start;
+    }
+
+    .botao-menu {
+        flex-direction: column;
+        /* Empilha os links */
+        gap: 10px;
+        width: 100%;
+        margin-top: 15px;
+        padding-left: 0;
+    }
+
+    .botao-menu li {
+        width: 100%;
+        text-align: left;
+    }
+
+    /* 2. Conteúdo Principal (Home e About) */
+    /* Muda os layouts de 50/50 para 100% de largura, empilhando o texto e a imagem */
+    .home,
+    .about {
+        flex-direction: column;
+        padding: 40px 5%;
+        /* Reduz o padding */
+        text-align: center;
+    }
+
+    .home-texto,
+    .about-texto {
+        width: 100%;
+        padding-right: 0;
+        padding-left: 0;
+        max-width: none;
+        order: 1;
+        /* Garante que o texto fique embaixo da imagem na home */
+    }
+
+    .home-texto h1 {
+        font-size: 4em;
+        /* Reduz o tamanho da fonte Great Vibes */
+    }
+
+    .home img,
+    .about img {
+        width: 80%;
+        /* Aumenta a imagem para ocupar mais espaço */
+        max-width: 350px;
+        order: 0;
+        /* Garante que a imagem fique em cima (home) ou embaixo (about) conforme a regra 'order' */
+        margin-bottom: 20px;
+    }
+
+    /* Inverte a ordem do texto na seção about (volta o texto para cima) */
+    .about-texto {
+        order: 0;
+        padding-right: 0;
+    }
+
+    .about img {
+        order: 1;
+        padding-left: 0;
+    }
+
+    /* 3. Seção Menu (Grade de Produtos) */
+    .menu-texto ul {
+        flex-direction: column;
+        /* Empilha os itens verticalmente */
+        align-items: center;
+    }
+
+    .menu-texto ul li {
+        width: 80%;
+        /* Dá mais largura aos itens */
+        max-width: 350px;
+        margin-bottom: 20px;
+    }
+
+    /* 5. Rodapé */
+    .rodape section {
+        flex-direction: column;
+        /* Empilha as colunas de links */
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .rodape section>p,
+    .rodape nav {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .rodape nav ul {
+        text-align: center;
+    }
+
+    .privacy {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .privacy span {
+        margin-right: 0;
+        /* Remove o 'push' à direita */
+    }
+}
+
+/* ------------------------------------------- */
+/* PONTO DE RUPTURA: Telas grandes (Ex: 4K/Ultrawide) */
+/* ------------------------------------------- */
+@media (min-width: 1600px) {
+
+    /* 1. Limita o Conteúdo Central */
+    /* Cria um contêiner central para todas as seções principais. */
+    .menu nav,
+    .home,
+    .about,
+    section.menu,
+    .rodape {
+        max-width: 1400px;
+        /* Define o limite máximo de largura do conteúdo */
+        margin-left: auto;
+        margin-right: auto;
+        /* O padding de 5% deve ser mantido para telas menores, mas aqui garantimos que centraliza */
+    }
+
+    /* Ajuste de espaçamento para as seções principais (Home e About) */
+    .home,
+    .about {
+        /* Desfaz o 'justify-content: center' para o conteúdo interno poder ter max-width */
+        justify-content: space-between;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* Garante que o menu de navegação e rodapé permaneçam em 100% da max-width */
+    .menu {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* 2. Ajuste Fino dos Elementos */
+
+    /* Aumenta a fonte do título "Rice Bowl" para telas muito grandes */
+    .home-texto h1 {
+        font-size: 7.5em;
+    }
+
+    /* Aumenta a largura dos elementos internos para ocupar o novo espaço */
+    .home img,
+    .about img {
+        width: 50%;
+    }
+
+    .home-texto,
+    .about-texto {
+        width: 50%;
+    }
+
+    /* Ajuste de espaçamento interno para as colunas do rodapé */
+    .rodape section {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
